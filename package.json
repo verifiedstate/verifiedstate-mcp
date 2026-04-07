@@ -1,0 +1,50 @@
+{
+  "name": "@verifiedstate/mcp",
+  "version": "1.1.0",
+  "description": "VerifiedState MCP — stdio bridge to hosted verified memory & Proof Meter (mcp.verifiedstate.ai). Cursor, Claude Code, Windsurf.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "verifiedstate-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "npm run build"
+  },
+  "mcpName": "verifiedstate",
+  "keywords": [
+    "verifiedstate",
+    "mcp",
+    "model-context-protocol",
+    "cursor",
+    "claude-code",
+    "windsurf",
+    "ai-memory",
+    "verified-memory",
+    "ai-agents",
+    "proof-meter",
+    "stdio",
+    "json-rpc"
+  ],
+  "author": "VerifiedState",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/verifiedstate/verifiedstate-mcp.git"
+  },
+  "homepage": "https://verifiedstate.ai/integrations/mcp",
+  "bugs": {
+    "url": "https://github.com/verifiedstate/verifiedstate-mcp/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.5.0"
+  }
+}
